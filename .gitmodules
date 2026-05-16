@@ -1,3 +1,0 @@
-[submodule "garage-admin-sdk-python"]
-	path = garage-admin-sdk-python
-	url = https://git.deuxfleurs.fr/garage-sdk/garage-admin-sdk-python.git
